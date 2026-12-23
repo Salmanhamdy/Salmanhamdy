@@ -19,6 +19,7 @@ At GenuDo I have built and deployed 50+ Arabic and English agents for WhatsApp, 
 - [**Blocked Countries API**](https://github.com/Salmanhamdy/Blocked-CountryTask): blocks visitors by country, with timed blocks and logging
 - [**Phonebook API**](https://github.com/Salmanhamdy/Phonebook): contacts API with JWT and role-based access on PostgreSQL
 - [**Online Exam System**](https://github.com/Salmanhamdy/OnlineExamSystemUpdate): exams with automatic scoring, for admins and students
+- [**Employee Management System**](https://github.com/Salmanhamdy/Employee-Department-Management-System): employees and departments, with sign-in and photo upload
 
 My client work is private, so it isn't shown here.
 
