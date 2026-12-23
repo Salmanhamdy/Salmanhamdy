@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Salman Hamdy
 
-<!--
-**Salmanhamdy/Salmanhamdy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an AI Automation Engineer in Cairo with a .NET backend background. I build AI agents and connect them to the tools a business already uses.
 
-Here are some ideas to get you started:
+At GenuDo I have built and deployed 50+ Arabic and English agents for WhatsApp, Messenger, Telegram and websites. I now manage delivery for 20+ business clients, from first requirements to support after launch.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+| Area | Tools |
+|---|---|
+| AI agents | LLM APIs, RAG, vector databases, prompt engineering, MCP |
+| Automation | n8n, Make, Zapier, Power Automate, webhooks |
+| Backend | C#, ASP.NET Core, Entity Framework Core, Python, REST APIs |
+| Data | SQL Server, PostgreSQL, Supabase, Power BI |
+
+## Projects
+
+- [**ECommerce512**](https://github.com/Salmanhamdy/ECommerce512): online store with user roles and Stripe Checkout
+- [**Blocked Countries API**](https://github.com/Salmanhamdy/Blocked-CountryTask): blocks visitors by country, with timed blocks and logging
+- [**Phonebook API**](https://github.com/Salmanhamdy/Phonebook): contacts API with JWT and role-based access on PostgreSQL
+- [**Online Exam System**](https://github.com/Salmanhamdy/OnlineExamSystemUpdate): exams with automatic scoring, for admins and students
+
+My client work is private, so it isn't shown here.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/salman-hamdy) · [salmanhamdy835@gmail.com](mailto:salmanhamdy835@gmail.com)
